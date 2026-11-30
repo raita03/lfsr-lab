@@ -1,0 +1,3 @@
+register,bits,max_period,tail_bits,cycle_bits
+reg1,12,4095,5,93
+reg2,19,524287,7,595

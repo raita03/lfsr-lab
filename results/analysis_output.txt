@@ -1,0 +1,25 @@
+[*] bytes matched by each register-1 guess:
+     2 bytes:  4031 guesses
+     3 bytes:    32 guesses
+    16 bytes:    32 guesses
+[+] 32 equivalent keys, first keystream byte always 233
+    reg1=110010100000 reg2=0100101100001001001  b1=160 + b2= 73 = 233
+    reg1=110010100001 reg2=0100101100001001000  b1=161 + b2= 72 = 233
+    reg1=110010100010 reg2=0100101100001000111  b1=162 + b2= 71 = 233
+    reg1=110010100011 reg2=0100101100001000110  b1=163 + b2= 70 = 233
+    reg1=110010111110 reg2=0100101100000101011  b1=190 + b2= 43 = 233
+    reg1=110010111111 reg2=0100101100000101010  b1=191 + b2= 42 = 233
+[+] reg1: tail 5 bits, then repeats every 93 bits (max possible 4095)
+[+] reg2: tail 7 bits, then repeats every 595 bits (max possible 524287)
+[+] keystream repeats every 55,335 bytes
+[+] reg1 cycle lengths over all 4,095 starting states: {1: 31, 3: 96, 31: 992, 93: 2976}
+[+] over 55,335 keystream bytes: 0x00 appears 212 times, 0xFF 0 times, other values 217 on average
+[*] keys left after n known bytes:
+    1 bytes: 8,386,560 keys
+    2 bytes: 32,760 keys
+    3 bytes: 64 keys
+    4 bytes: 32 keys
+    5 bytes: 32 keys
+    6 bytes: 32 keys
+    7 bytes: 32 keys
+    8 bytes: 32 keys
