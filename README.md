@@ -2,8 +2,6 @@
 
 TU Dublin, MSc in Computing (Applied Cybersecurity), Secure Communication and Cryptography.
 
-Group members: [add names]
-
 We recover the key of a two-LFSR stream cipher and decrypt `flag.enc`, an encrypted PNG.
 The flag is `flag{LFSRs for the win - 312}`.
 
